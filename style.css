@@ -1,0 +1,59 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+body{
+  min-height: 100hv;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,#1e3c72,#2a5298);
+}
+.weather-card{
+  width: 350px;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: center;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  box-shadow: 0 0 30px rgba(0,0,0,0.3);
+}
+h1{
+  margin-bottom: 20px;
+}
+input{
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  outline: none;
+}
+button{
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #ffb400;
+  font-weight: bold;
+  cursor: pointer;
+}
+#result{
+  margin-top: 25px;
+  font-size: 18px;
+}
+.weather-info{
+  animation: fade 0.5s ease;
+}
+@keyframes fade{
+  from{
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
